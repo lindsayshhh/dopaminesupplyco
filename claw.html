@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff9ee"><title>The Dopamine Dispenser: A Pixel Claw Machine Game | Dopamine Supply Co.</title>
+<meta name="description" content="A free pixel claw machine full of weird little gifts. Steer the claw, drop it, and win a find plus a prize ticket to share.">
+<meta property="og:title" content="The Dopamine Dispenser"><meta property="og:description" content="A pixel claw machine full of weird little gifts. Free play.">
+<link rel="canonical" href="https://dopaminesupplyco.com/claw.html"><meta property="og:url" content="https://dopaminesupplyco.com/claw.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Dopamine Supply Co."><meta property="og:image" content="https://dopaminesupplyco.com/assets/og/prescription.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Dopamine Dispenser, a claw machine game from Dopamine Supply Co."><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"The Dopamine Dispenser"}</script><link rel="icon" href="assets/dopamine-logo-transparent.png" type="image/png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&amp;family=Press+Start+2P&amp;family=Space+Grotesk:wght@500;700&amp;display=swap"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="capsule.css"><link rel="stylesheet" href="guides.css"><link rel="stylesheet" href="rx.css"><link rel="stylesheet" href="shop.css"><link rel="stylesheet" href="game.css"><link rel="stylesheet" href="claw.css">
+<script src="config.js" defer></script><script src="catalog.js" defer></script><script src="app.js" defer></script><script src="claw.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#claw">Skip to the game</a>
+<header class="header wrap"><a class="brand" href="index.html" aria-label="Dopamine Supply Co. home"><img class="brand-logo" src="assets/dopamine-logo-transparent.png" alt="Dopamine Supply Co." width="1254" height="1254"></a><nav aria-label="Main navigation"><a class="nav-discover" href="prescription.html">Get a prescription</a><a class="nav-discover" href="index.html#guides">Gift guides</a><a class="nav-discover" href="home-decor.html">Home decor</a><a class="nav-discover" href="index.html#collection">Browse</a><a class="nav-discover" href="index.html#shop">My designs</a><button class="nav-save" id="open-saved"><span aria-hidden="true">♡</span> Saved <span id="saved-count" class="count">0</span></button></nav></header><nav class="quick-nav" aria-label="Quick links"><a href="index.html#guides">Gift guides</a><a href="home-decor.html">Home decor</a><a href="prescription.html">Gift quiz</a><a href="index.html#shop">My designs</a><a href="index.html#collection">Browse</a></nav>
+<main>
+<section class="claw" id="claw"><div class="claw-inner wrap">
+<div class="claw-intro">
+  <p class="claw-eyebrow">A little arcade game · Free play</p>
+  <h1>The Dopamine <span>Dispenser.</span></h1>
+  <p class="claw-sub">A claw machine stuffed with weird little finds. Steer the claw, drop it, and see what comes out of the chute.</p>
+</div>
+<div class="cab" id="claw-cab">
+  <div class="cab-marquee" aria-hidden="true"><span class="cab-m1">DOPAMINE</span><span class="cab-m2">DISPENSER</span></div>
+  <div class="cab-hud" aria-hidden="true">
+    <span>CREDIT <b id="hud-credit">00</b></span><span>TIME <b id="hud-time">20</b></span><span>TRIES <b id="hud-tries">00</b></span><span>WON <b id="hud-won">00</b></span>
+  </div>
+  <div class="cab-screen"><canvas id="claw-canvas" width="192" height="208" role="img" aria-label="A claw machine tank full of pixel gifts, with a claw on a rail and a prize chute on the left."></canvas></div>
+  <div class="cab-panel">
+    <div class="cab-stick">
+      <button type="button" class="cab-arrow" id="claw-left" aria-label="Move claw left (hold)"><span aria-hidden="true">◀</span></button>
+      <button type="button" class="cab-arrow" id="claw-right" aria-label="Move claw right (hold)"><span aria-hidden="true">▶</span></button>
+    </div>
+    <button type="button" class="cab-drop" id="claw-drop">DROP</button>
+    <button type="button" class="cab-coin" id="claw-coin"><span class="cab-slot" aria-hidden="true"></span>INSERT COIN</button>
+  </div>
+  <p class="cab-keys">Keys: <kbd>←</kbd> <kbd>→</kbd> move · <kbd>Space</kbd> drop · <kbd>Enter</kbd> coin</p>
+  <noscript><p class="cab-keys">This game needs JavaScript. You can still <a href="index.html#collection">browse every find</a>.</p></noscript>
+</div>
+<div class="sr-only" id="claw-status" role="status" aria-live="polite"></div>
+
+<div class="claw-win" id="claw-win" hidden>
+  <p class="claw-win-flash" aria-hidden="true">★ PRIZE DISPENSED ★</p>
+  <h2 id="win-title" tabindex="-1">You won the <span id="win-name"></span>!</h2>
+  <p class="claw-win-tries" id="win-tries"></p>
+  <div class="claw-win-grid">
+    <div class="se-found claw-found"><img id="win-photo" src="assets/dopamine-logo-transparent.png" alt="" width="400" height="400"><div><p id="win-caption"></p><div class="se-found-actions" id="win-actions"></div></div></div>
+    <figure class="claw-ticket"><img id="win-ticket" alt="Your pixel prize ticket to share" width="1080" height="1350" hidden><figcaption>Your prize ticket</figcaption></figure>
+  </div>
+  <div class="claw-win-actions">
+    <button type="button" class="cab-btn pink" id="win-share"><span id="win-share-label">Share my ticket</span></button>
+    <button type="button" class="cab-btn" id="win-download" hidden>Download PNG</button>
+    <button type="button" class="cab-btn yellow" id="win-again">Play again</button>
+  </div>
+  <div class="se-copy claw-copy" id="win-copy" hidden><label for="win-copy-text">Copy and share:</label><textarea id="win-copy-text" readonly></textarea></div>
+</div>
+</div></section>
+<section class="wrap claw-shelf-wrap" id="claw-shelf-wrap" hidden>
+  <div class="se-dispensed-head"><h2>Your prize shelf.</h2><p id="claw-shelf-note"></p></div>
+  <div class="se-dispensed claw-shelf" id="claw-shelf"></div>
+</section>
+<section class="wrap claw-more">
+  <a class="rx-btn light" href="side-effects.html">Play Name That Side Effect</a>
+  <a class="rx-btn light" href="prescription.html">Get a gift prescription</a>
+  <a class="rx-link" href="index.html#collection">Browse every find <span aria-hidden="true">→</span></a>
+</section>
+</main>
+<footer class="wrap"><div class="footer-top"><div class="footer-sign"><img class="mascot footer-mascot" src="assets/mascot/wave.webp" alt="" aria-hidden="true" width="300" height="400" loading="lazy" decoding="async"><p class="disclosure">As an Amazon Associate I earn from qualifying purchases.</p></div><div><button class="text-button" id="about">About</button><button class="text-button" id="privacy">Privacy</button></div></div></footer>
+<dialog id="detail" class="detail-dialog"><button class="close" aria-label="Close product details" data-close>×</button><div id="detail-content"></div></dialog>
+<dialog id="saved" class="saved-dialog"><button class="close" aria-label="Close wish list" data-close>×</button><h2 id="list-title">Saved finds.</h2><p class="list-note" id="list-note">Saved on this device.</p><div id="saved-items"></div><div class="list-actions"><button class="solid" id="share-list">Share list ↗</button><button class="text-button" id="own-list" hidden>My saved finds</button></div><div id="copy-fallback" hidden><label for="share-url">Copy this link:</label><input id="share-url" readonly><button class="text-button" id="select-link">Select link</button></div></dialog>
+<dialog id="info" class="info-dialog"><button class="close" aria-label="Close information" data-close>×</button><div id="info-content"></div></dialog>
+<div class="toast" id="toast" role="status"></div><div class="sr-only" id="surprise-status" role="status"></div>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "70ca9a18d5b5461687466235cbd3d777"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
