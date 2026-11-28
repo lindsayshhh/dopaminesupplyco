@@ -214,10 +214,11 @@ function grab() {
   }
   if (!pick) { plan = null; return; }
   const c = 1 - dx / (S / 2);
-  // About one grab in three lands; every miss nudges the odds up so nobody stays stuck.
-  const pWin = Math.min(0.9, 0.1 + 0.5 * c * c + 0.07 * fails);
+  // A well-aimed grab holds about 2 times in 3. Each miss raises the odds, and after
+  // 3 misses in a row any decent grab is guaranteed to make it to the chute.
+  const pWin = fails >= 3 && c >= 0.25 ? 1 : Math.min(0.95, 0.3 + 0.55 * c + 0.12 * fails);
   const win = Math.random() < pWin;
-  plan = { z: pick, win, slipAt: win ? 2 : c < 0.3 ? 0.08 : 0.2 + Math.random() * 0.75, offset: pick.x + S / 2 - clawX };
+  plan = { z: pick, win, slipAt: win ? 2 : c < 0.15 ? 0.08 : 0.35 + Math.random() * 0.6, offset: pick.x + S / 2 - clawX };
 }
 function slip() {
   const z = held; held = null;
