@@ -3146,7 +3146,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/71Ju40vOgML._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DTC5S4T8",
   "amazonVerified": "2026-10-24",
-  "active": true
+  "active": false
  },
  {
   "id": "meerkat-jar-spatula",
@@ -4015,7 +4015,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/81r02EQUpLL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0HNVCCLYX",
   "amazonVerified": "2026-10-28",
-  "active": true
+  "active": false
  },
  {
   "id": "dnd-dice-advent-calendar",
@@ -4032,7 +4032,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/91DHu0pdOPL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0H6SSGLZS",
   "amazonVerified": "2026-10-28",
-  "active": true
+  "active": false
  },
  {
   "id": "anatomy-ornament-advent-calendar",
@@ -4152,7 +4152,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/91eq3sPDTfL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0HFYPSJKW",
   "amazonVerified": "2026-10-28",
-  "active": true
+  "active": false
  },
  {
   "id": "sephora-beauty-advent-calendar",
@@ -4377,7 +4377,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/81x7mul8pxL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B01MCUSHKA",
   "amazonVerified": "2026-11-01",
-  "active": true
+  "active": false
  },
  {
   "id": "floppy-disk-coasters",
@@ -4465,7 +4465,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/71QLANF5NML._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GMC39XJV",
   "amazonVerified": "2026-11-01",
-  "active": true
+  "active": false
  },
  {
   "id": "talk-to-your-kittens-catnip-toy",
@@ -4697,7 +4697,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/61dtfnvez1L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B086FPKMCF",
   "amazonVerified": "2026-11-01",
-  "active": true
+  "active": false
  },
  {
   "id": "anatomical-heart-plush",
@@ -4750,7 +4750,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/81+J84uuW1L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B07Q3YCXN5",
   "amazonVerified": "2026-11-01",
-  "active": true
+  "active": false
  },
  {
   "id": "gnome-dish-brush",
@@ -5017,7 +5017,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/31EPW6b9T5L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GZWVW6BH",
   "amazonVerified": null,
-  "active": true
+  "active": false
  },
  {
   "id": "chubby-raccoon-plush",
@@ -5035,7 +5035,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/41A0bVg5XPL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0C3GV2GVS",
   "amazonVerified": null,
-  "active": true
+  "active": false
  },
  {
   "id": "colorful-acrylic-chandelier",
@@ -5086,7 +5086,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/41e0dc0JrjL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0FMYPQJL2",
   "amazonVerified": null,
-  "active": true
+  "active": false
  },
  {
   "id": "macaroni-candle",
@@ -5299,7 +5299,7 @@ window.PRODUCTS = [
   "imageSource": "https://m.media-amazon.com/images/I/31x-NEH0jnL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0F88SL8VT",
   "amazonVerified": null,
-  "active": true
+  "active": false
  },
  {
   "id": "two-tone-glass-vases",

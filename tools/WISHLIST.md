@@ -104,3 +104,7 @@ guide page in Playwright (Chromium at /opt/pw-browsers/chromium) for JS errors a
 - add_finds.py appends the find to its room and runs tools/build_decor.py, which rebuilds the page, the chip counts
   and the homepage tiles (the first three finds of each room are the tile photos). To move or reorder items, edit
   tools/home-decor.json and run `python3 tools/build_decor.py && python3 tools/seo_pass.py`.
+
+## Hiding sold out finds (added Dec 2026)
+- `python3 tools/hide_finds.py hide <id> ...` takes a find off every page; `show <id> ...` puts it back. Hidden finds are kept in
+  tools/hidden-finds.json. When a wish list check shows a price again for one of those, run `show` on it.
