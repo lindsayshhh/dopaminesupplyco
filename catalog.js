@@ -5481,703 +5481,889 @@ window.PRODUCTS = [
  },
  {
   "id": "glass-bubble-chandelier",
-  "name": "glass-bubble-chandelier",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Glass bubble chandelier",
+  "caption": "A big cluster of shimmery glass bubbles that looks like someone froze a bubble bath mid-air. The splurge pick.",
+  "brand": "Puyveyor",
+  "moods": [
+   "Colorful",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0H38RZ7WP",
   "sourceType": "amazon",
   "image": "assets/glass-bubble-chandelier.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41EiOwYf0vL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0H38RZ7WP",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "hug-this-pillow",
-  "name": "hug-this-pillow",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Hug This Pillow heart pillow",
+  "caption": "A black velvety heart that says Hug This Pillow Until You Can Hug Me. A stand-in, but a soft one.",
+  "brand": "QIONG MENG",
+  "moods": [
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0FZZTY2Z5",
   "sourceType": "amazon",
   "image": "assets/hug-this-pillow.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41LE8okb0CL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0FZZTY2Z5",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "i-heart-my-wife-socks",
-  "name": "i-heart-my-wife-socks",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "I Love My Wife socks",
+  "caption": "Black socks covered in little hearts, with I Love My Wife across the top. Subtle, he is not.",
+  "brand": "Dnicukii",
+  "moods": [
+   "Unnecessary",
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0G5YCNMRW",
   "sourceType": "amazon",
   "image": "assets/i-heart-my-wife-socks.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41OF6u3GnxL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0G5YCNMRW",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "grumpy-cat-ankle-socks",
-  "name": "grumpy-cat-ankle-socks",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Grumpy cat ankle socks",
+  "caption": "Five pairs of ankle socks starring one deeply unimpressed cat. One says It's Fine, I'm Fine. It isn't.",
+  "brand": "WARMVIN",
+  "moods": [
+   "Weird",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DC4C817Z",
   "sourceType": "amazon",
   "image": "assets/grumpy-cat-ankle-socks.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51aPzKa9oHL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DC4C817Z",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "shawty-u-fine-teddy-bear",
-  "name": "shawty-u-fine-teddy-bear",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Shawty U Fine teddy bear",
+  "caption": "A sweet, classic teddy bear holding a heart with a message your grandma did not approve. Romance is alive.",
+  "brand": "Hollabears",
+  "moods": [
+   "Weird",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B00P279412",
   "sourceType": "amazon",
   "image": "assets/shawty-u-fine-teddy-bear.webp",
   "imageSource": "https://m.media-amazon.com/images/I/416+o-CQHzL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B00P279412",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "holding-hands-socks",
-  "name": "holding-hands-socks",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Holding hands socks",
+  "caption": "Two pairs of white socks with googly eyes and tiny magnetic arms, so your feet can hold hands.",
+  "brand": "Smilelife",
+  "moods": [
+   "Weird",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0C8TMB5WZ",
   "sourceType": "amazon",
   "image": "assets/holding-hands-socks.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41bpXj7-9TL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0C8TMB5WZ",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "photo-visor-clip",
-  "name": "photo-visor-clip",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Custom photo visor clip",
+  "caption": "Your photo on a playing card that clips to the car visor, with Drive Safe, My Love written across it.",
+  "brand": "H-DEWALL",
+  "moods": [
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GJCCTKGC",
   "sourceType": "amazon",
   "image": "assets/photo-visor-clip.webp",
   "imageSource": "https://m.media-amazon.com/images/I/5185uV6RbTL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GJCCTKGC",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "date-night-decider",
-  "name": "date-night-decider",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Date night decider dice",
+  "caption": "Wooden dice that settle what to eat, what to do and what comes after that. They come with a little board and a velvet bag.",
+  "brand": "RORTUSAT",
+  "moods": [
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0D8LCXPBP",
   "sourceType": "amazon",
   "image": "assets/date-night-decider.webp",
   "imageSource": "https://m.media-amazon.com/images/I/417e7pYpqvL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0D8LCXPBP",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "couple-trading-card",
-  "name": "couple-trading-card",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Custom couple trading card",
+  "caption": "Your couple photo turned into an anime trading card, sealed in a collector's case. Love level: 100.",
+  "brand": "Evamall",
+  "moods": [
+   "Weird",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GC9ZLWZN",
   "sourceType": "amazon",
   "image": "assets/couple-trading-card.webp",
   "imageSource": "https://m.media-amazon.com/images/I/511BuBshnmL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GC9ZLWZN",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "reasons-i-love-you-jar",
-  "name": "reasons-i-love-you-jar",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "I Love You Because jar",
+  "caption": "A glass jar with 50 blank notes for all the reasons you like them. You write them, they keep them forever.",
+  "brand": "AW BRIDAL",
+  "moods": [
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DRYJQ6LQ",
   "sourceType": "amazon",
   "image": "assets/reasons-i-love-you-jar.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41x9Avb+gAL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DRYJQ6LQ",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "you-are-my-penguin-gift-box",
-  "name": "you-are-my-penguin-gift-box",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "You Are My Penguin gift box",
+  "caption": "A little box with a P.S. I Love You penguin keychain, a red heart stone and a card about how penguins pick their person.",
+  "brand": "BABYQLO",
+  "moods": [
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0FVY2BBC7",
   "sourceType": "amazon",
   "image": "assets/you-are-my-penguin-gift-box.webp",
   "imageSource": "https://m.media-amazon.com/images/I/517rp9VsUcL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0FVY2BBC7",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "photo-brick-puzzle",
-  "name": "photo-brick-puzzle",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Custom photo brick puzzle",
+  "caption": "Your photo as a king of hearts, built out of little toy bricks. Some assembly required, like any good relationship.",
+  "brand": "NAZENTI",
+  "moods": [
+   "Colorful",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GJ6FQTXH",
   "sourceType": "amazon",
   "image": "assets/photo-brick-puzzle.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41T4yQrRS7L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GJ6FQTXH",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "custom-face-pillow",
-  "name": "custom-face-pillow",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Custom face pillow",
+  "caption": "Send in a photo and get it back as a pillow. Works for partners, babies, dogs, cats and one very dramatic selfie.",
+  "brand": "Chericosy",
+  "moods": [
+   "Weird",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DSW6VCTL",
   "sourceType": "amazon",
   "image": "assets/custom-face-pillow.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41vsrurKrTL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DSW6VCTL",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "custom-song-plaque",
-  "name": "custom-song-plaque",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Custom song plaque",
+  "caption": "A clear plaque with your photo and your song on it, laid out like a music player. Now playing: you two.",
+  "brand": "Greatminer",
+  "moods": [
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GY8ZQG4P",
   "sourceType": "amazon",
   "image": "assets/custom-song-plaque.webp",
   "imageSource": "https://m.media-amazon.com/images/I/419YNfG0rUL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GY8ZQG4P",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "penguin-love-pebble",
-  "name": "penguin-love-pebble",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Penguin love pebble",
+  "caption": "A smooth black stone engraved with two penguins, in its own gift box. Penguins propose with pebbles, so this counts.",
+  "brand": "Faythory",
+  "moods": [
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GFHM5XRQ",
   "sourceType": "amazon",
   "image": "assets/penguin-love-pebble.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51KDalACv7L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GFHM5XRQ",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "brick-heart-keychains",
-  "name": "brick-heart-keychains",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Brick heart keychains",
+  "caption": "Two keychains, two bricks, one red heart when you snap them together. Sweet without being sappy.",
+  "brand": "MPK",
+  "moods": [
+   "Colorful",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DCTH9PXC",
   "sourceType": "amazon",
   "image": "assets/brick-heart-keychains.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41ZvCP+d2KL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DCTH9PXC",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "forever-roses-heart-box",
-  "name": "forever-roses-heart-box",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Forever roses in a heart box",
+  "caption": "Sixteen real preserved roses in a heart-shaped box, bow and all. The bouquet that skips the wilting part.",
+  "brand": "GLAMOUR BOUTIQUE",
+  "moods": [
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0BBBG4QMF",
   "sourceType": "amazon",
   "image": "assets/forever-roses-heart-box.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51LYqxhUcYL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0BBBG4QMF",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "pinky-promise-keychains",
-  "name": "pinky-promise-keychains",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Pinky promise keychains",
+  "caption": "Two keychains with little hands that hook pinkies. Legally binding in every friendship.",
+  "brand": "AmoraKiva",
+  "moods": [
+   "Cozy",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0D56X3YC6",
   "sourceType": "amazon",
   "image": "assets/pinky-promise-keychains.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51mrCqGYyJL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0D56X3YC6",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "hearts-and-kisses-fuzzy-socks",
-  "name": "hearts-and-kisses-fuzzy-socks",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Hearts and kisses fuzzy socks",
+  "caption": "Three pairs of fuzzy socks covered in hearts, lips and XOXO. Love, but make it warm feet.",
+  "brand": "GoHere",
+  "moods": [
+   "Cozy",
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0HNSPV3Q6",
   "sourceType": "amazon",
   "image": "assets/hearts-and-kisses-fuzzy-socks.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51H3kmlK-UL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0HNSPV3Q6",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "light-when-naked-candle",
-  "name": "light-when-naked-candle",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Light When You Want Me Naked candle",
+  "caption": "A black jar candle that skips the small talk. It says Light When You Want Me Naked, and that's the whole plan.",
+  "brand": "DONVON",
+  "moods": [
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0H7QRZZKS",
   "sourceType": "amazon",
   "image": "assets/light-when-naked-candle.webp",
   "imageSource": "https://m.media-amazon.com/images/I/413KoeELuDL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0H7QRZZKS",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "stick-figure-friend-keychains",
-  "name": "stick-figure-friend-keychains",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Rude stick figure keychains",
+  "caption": "Two smiling stick figure keychains with a very rude little greeting for each other. True friendship.",
+  "brand": "Crizaor",
+  "moods": [
+   "Weird",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DP6M428T",
   "sourceType": "amazon",
   "image": "assets/stick-figure-friend-keychains.webp",
   "imageSource": "https://m.media-amazon.com/images/I/31NW3iA3k9L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DP6M428T",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "desktop-folder-drive-case",
-  "name": "desktop-folder-drive-case",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Folder-shaped drive case",
+  "caption": "A case for a tiny SSD drive that looks exactly like the yellow folder on your computer. Fits the small 2230 size, drive not included.",
+  "brand": "Hagibis",
+  "moods": [
+   "Unnecessary",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GF1XGNBX",
   "sourceType": "amazon",
   "image": "assets/desktop-folder-drive-case.webp",
   "imageSource": "https://m.media-amazon.com/images/I/11mwcoqBkDL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GF1XGNBX",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "rainbow-tufted-pillow-covers",
-  "name": "rainbow-tufted-pillow-covers",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Rainbow tufted pillow cover",
+  "caption": "Shaggy rainbow stripes with a tassel on every side. Your couch just got recess.",
+  "brand": "LIGICKY",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B09Z2RFSDD",
   "sourceType": "amazon",
   "image": "assets/rainbow-tufted-pillow-covers.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51B73v0YfUL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B09Z2RFSDD",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "reversible-octopus-plush",
-  "name": "reversible-octopus-plush",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Reversible mood octopus",
+  "caption": "A palm-sized octopus that flips from happy pink to grumpy pink. Say it without saying it.",
+  "brand": "TeeTurtle",
+  "moods": [
+   "Cozy",
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B07H4HKDG7",
   "sourceType": "amazon",
   "image": "assets/reversible-octopus-plush.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41KrZtoseWL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B07H4HKDG7",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "rainbow-pasta-bowls",
-  "name": "rainbow-pasta-bowls",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Rainbow pasta bowls",
+  "caption": "Six big bowls in six loud colors, and they go right in the dishwasher. Pasta night, now with a dress code.",
+  "brand": "French Bull",
+  "moods": [
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0CSMB8TJN",
   "sourceType": "amazon",
   "image": "assets/rainbow-pasta-bowls.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41RH3KuJAmL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0CSMB8TJN",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "wavy-yellow-picture-frame",
-  "name": "wavy-yellow-picture-frame",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Wavy yellow picture frame",
+  "caption": "A squiggly yellow frame that looks like a cookie and makes any photo happier.",
+  "brand": "YESKAY",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0FT72KVZ1",
   "sourceType": "amazon",
   "image": "assets/wavy-yellow-picture-frame.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41B7oafPkJL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0FT72KVZ1",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "sailboat-salt-and-pepper",
-  "name": "sailboat-salt-and-pepper",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Sailboat salt and pepper shakers",
+  "caption": "Two ceramic sails, one salt and one pepper, that ride in a little wooden boat. Dinner sets sail at six.",
+  "brand": "UNEAK",
+  "moods": [
+   "Colorful",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DK7PTF2T",
   "sourceType": "amazon",
   "image": "assets/sailboat-salt-and-pepper.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51r4PgFQ3DL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DK7PTF2T",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "rainbow-metal-chopsticks",
-  "name": "rainbow-metal-chopsticks",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Rainbow metal chopsticks",
+  "caption": "Five pairs of shimmery rainbow chopsticks in a gift box that's just as shiny. Takeout, upgraded.",
+  "brand": "TIAKO",
+  "moods": [
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0G576K5F5",
   "sourceType": "amazon",
   "image": "assets/rainbow-metal-chopsticks.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51X3gyEsYDL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0G576K5F5",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "color-changing-wall-sconces",
-  "name": "color-changing-wall-sconces",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Color-changing wall sconces",
+  "caption": "Two gold wall lamps that run on rechargeable bulbs, so there's no wiring. Fancy hotel or tiny disco, your call.",
+  "brand": "Depuley",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DRCVXK8J",
   "sourceType": "amazon",
   "image": "assets/color-changing-wall-sconces.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41MsAvtDZ4L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DRCVXK8J",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "tiny-seagull-portrait",
-  "name": "tiny-seagull-portrait",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Tiny seagull portrait",
+  "caption": "A seagull in sunglasses in a fancy gold frame about the size of a coaster. He has eaten your fries before.",
+  "brand": "Ebroniah",
+  "moods": [
+   "Weird",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GWZV3VND",
   "sourceType": "amazon",
   "image": "assets/tiny-seagull-portrait.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51hrZd1dGuL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GWZV3VND",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "big-spoon-body-pillow",
-  "name": "big-spoon-body-pillow",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Big Spoon body pillow",
+  "caption": "A three-foot plush spoon with a flirty face and weighted hands for hugging you back. Finally, someone else is the big spoon.",
+  "brand": "Spoonmeez",
+  "moods": [
+   "Weird",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GFC59C3W",
   "sourceType": "amazon",
   "image": "assets/big-spoon-body-pillow.webp",
   "imageSource": "https://m.media-amazon.com/images/I/31aA1hcJdAL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GFC59C3W",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "groovy-checkered-body-pillow",
-  "name": "groovy-checkered-body-pillow",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Groovy checkered body pillow cover",
+  "caption": "Melting rainbow stripes on top, checkerboard on the bottom. A body pillow cover straight out of a roller rink.",
+  "brand": "YUISRWA",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GWMBLFN3",
   "sourceType": "amazon",
   "image": "assets/groovy-checkered-body-pillow.webp",
   "imageSource": "https://m.media-amazon.com/images/I/31eEKoeSRvL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GWMBLFN3",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "frosting-heart-frame",
-  "name": "frosting-heart-frame",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Frosting heart picture frame",
+  "caption": "A glossy pink heart frame that looks piped on like cake frosting. Do not lick.",
+  "brand": "Isaac Jacobs",
+  "moods": [
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DBMTN422",
   "sourceType": "amazon",
   "image": "assets/frosting-heart-frame.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41AOUhZCEnL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DBMTN422",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "pink-books-by-color",
-  "name": "pink-books-by-color",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Pink books by color",
+  "caption": "A set of three real books, chosen because they're pink. Judging by the cover is the whole point.",
+  "brand": "Covogoods",
+  "moods": [
+   "Colorful",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0BWSMF5CF",
   "sourceType": "amazon",
   "image": "assets/pink-books-by-color.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41kyCcxKJTL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0BWSMF5CF",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "mommy-shark-plush",
-  "name": "mommy-shark-plush",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Shark with five sea babies",
+  "caption": "A big plush shark with five little sea creatures tucked inside, turtle included. Lunch, but they're all friends.",
+  "brand": "MorisMos",
+  "moods": [
+   "Cozy",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0BN63MNVD",
   "sourceType": "amazon",
   "image": "assets/mommy-shark-plush.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41oTJbruDmL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0BN63MNVD",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "rainbow-plaid-tablecloth",
-  "name": "rainbow-plaid-tablecloth",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Rainbow plaid tablecloth",
+  "caption": "A cheerful rainbow plaid for the table, washable for when spaghetti happens.",
+  "brand": "EKIB",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0BX4T7M7C",
   "sourceType": "amazon",
   "image": "assets/rainbow-plaid-tablecloth.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51d-n9ilAmL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0BX4T7M7C",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "trippy-record-wall-decor",
-  "name": "trippy-record-wall-decor",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Trippy record wall art",
+  "caption": "Four 12-inch record-shaped prints with aliens, skeletons and melty smiley faces. All of the look, none of the skipping.",
+  "brand": "HK Studio",
+  "moods": [
+   "Colorful",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0CN6YKLJM",
   "sourceType": "amazon",
   "image": "assets/trippy-record-wall-decor.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51eZuaujNyL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0CN6YKLJM",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "floral-record-wall-decor",
-  "name": "floral-record-wall-decor",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Flower record wall art",
+  "caption": "Four 12-inch record-shaped prints covered in daisies, mushrooms and wildflowers. Side B is a garden.",
+  "brand": "HK Studio",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0D98FD3NL",
   "sourceType": "amazon",
   "image": "assets/floral-record-wall-decor.webp",
   "imageSource": "https://m.media-amazon.com/images/I/61fM6K49AxL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0D98FD3NL",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "disco-geese",
-  "name": "disco-geese",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Disco geese",
+  "caption": "Two little geese covered in mirror tiles, one silver and one shimmery rainbow. They only came for the dance floor.",
+  "brand": "LUVENDRILLE",
+  "moods": [
+   "Colorful",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0HJNGYWQ4",
   "sourceType": "amazon",
   "image": "assets/disco-geese.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41c2MGJSbpL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0HJNGYWQ4",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "glowing-orb-lamp",
-  "name": "glowing-orb-lamp",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Glowing orb lamp",
+  "caption": "A big rechargeable ball of light that turns whatever color you ask it to. Your own personal moon.",
+  "brand": "Mr.Go",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B01EBS5OS4",
   "sourceType": "amazon",
   "image": "assets/glowing-orb-lamp.webp",
   "imageSource": "https://m.media-amazon.com/images/I/3141gsR2EZL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B01EBS5OS4",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "jellyfish-lamp",
-  "name": "jellyfish-lamp",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Jellyfish lamp",
+  "caption": "A little round tank where fake jellyfish drift around in glowing water. All of the aquarium, none of the feeding.",
+  "brand": "Eyesound",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0FDG7FGP7",
   "sourceType": "amazon",
   "image": "assets/jellyfish-lamp.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41gTQmFZWIL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0FDG7FGP7",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "star-eyes-smiley-neon",
-  "name": "star-eyes-smiley-neon",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Star-eyed smiley neon",
+  "caption": "A yellow neon smiley with big pink stars for eyes. It's thrilled to see you.",
+  "brand": "wootfairy",
+  "moods": [
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DFY8D1PJ",
   "sourceType": "amazon",
   "image": "assets/star-eyes-smiley-neon.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51rlkSJaGKL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DFY8D1PJ",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "mini-sand-art-table",
-  "name": "mini-sand-art-table",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Mini sand art table",
+  "caption": "A glowing bowl of sand where a little metal ball draws patterns all by itself. Hypnotizing, and a real splurge.",
+  "brand": "Grounded Labs",
+  "moods": [
+   "Unnecessary",
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0F6ZFJLDL",
   "sourceType": "amazon",
   "image": "assets/mini-sand-art-table.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41+eQgDzbEL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0F6ZFJLDL",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "high-end-gays-doormat",
-  "name": "high-end-gays-doormat",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Home of Some High-End Gays doormat",
+  "caption": "A doormat that announces exactly who lives here. Wipe your feet, darling.",
+  "brand": "JiXianJu",
+  "moods": [
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0CQK962H5",
   "sourceType": "amazon",
   "image": "assets/high-end-gays-doormat.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51uKgURpvUL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0CQK962H5",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "pink-flower-bath-mat",
-  "name": "pink-flower-bath-mat",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Pink flower bath mat",
+  "caption": "Two big fluffy pink flowers for your bathroom floor. Step out of the shower and into a garden.",
+  "brand": "Wylumen",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0H6PK7PC7",
   "sourceType": "amazon",
   "image": "assets/pink-flower-bath-mat.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51brQgANQbL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0H6PK7PC7",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "be-a-good-human-sign",
-  "name": "be-a-good-human-sign",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Be a Good Human sign",
+  "caption": "A little wooden sign with a big rainbow and four very reasonable words.",
+  "brand": "Qious",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0BCPV76M3",
   "sourceType": "amazon",
   "image": "assets/be-a-good-human-sign.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41qDsq9sfXL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0BCPV76M3",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "rainbow-stripe-bath-mat",
-  "name": "rainbow-stripe-bath-mat",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Rainbow stripe bath mat",
+  "caption": "A soft, bright, stripy bath mat that brings every color to the party. Mornings need all the help they can get.",
+  "brand": "NIENLCIP",
+  "moods": [
+   "Colorful",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B09VSKB5ZW",
   "sourceType": "amazon",
   "image": "assets/rainbow-stripe-bath-mat.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51pZLnGQETL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B09VSKB5ZW",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "pixel-art-display",
-  "name": "pixel-art-display",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Pixel art display",
+  "caption": "A 64 by 64 pixel screen for your wall or desk that shows retro animations, the time and whatever you draw in the app.",
+  "brand": "Divoom",
+  "moods": [
+   "Colorful",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B09H3YWPCH",
   "sourceType": "amazon",
   "image": "assets/pixel-art-display.webp",
   "imageSource": "https://m.media-amazon.com/images/I/511GDba5EEL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B09H3YWPCH",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "nes-cartridge-coasters",
-  "name": "nes-cartridge-coasters",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "NES cartridge coasters",
+  "caption": "Eight coasters that look like classic Nintendo game cartridges. Blowing on them won't help.",
+  "brand": "Paladone",
+  "moods": [
+   "Colorful",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B078YHCXWX",
   "sourceType": "amazon",
   "image": "assets/nes-cartridge-coasters.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41apuzF2v3L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B078YHCXWX",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "rainbow-spider-chandelier",
-  "name": "rainbow-spider-chandelier",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Rainbow spider chandelier",
+  "caption": "Eight bulbs on long cords, every cord a different color. Drape each one where you like and the ceiling becomes a crayon box.",
+  "brand": "KJLARS",
+  "moods": [
+   "Colorful",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B088FLXZ9T",
   "sourceType": "amazon",
   "image": "assets/rainbow-spider-chandelier.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41q13ULxlHL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B088FLXZ9T",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  }
 ];
 window.SHOP_ITEMS = [{"id":"tiny-person-necklace","name":"Tiny person necklace","caption":"A hand-painted tiny human sealed in a clear pill capsule. Emotional support, worn daily.","kind":"Necklace","price":"$20.00","url":"https://www.etsy.com/listing/4606008946/hand-painted-miniature-person-necklace","image":"assets/shop/tiny-person-necklace.webp","alt":"Clear pill-shaped capsule pendant holding a tiny hand-painted woman in a purple top, on a silver chain"},{"id":"just-say-no-tee","name":"Just Say No tee","caption":"A retro green circle logo with a firm little message. Garment-dyed and lived-in soft.","kind":"Unisex tee","price":"$35.00","url":"https://www.etsy.com/listing/4593892518/just-say-no-circle-logo-t-shirt-retro","image":"assets/shop/just-say-no-tee.webp","alt":"White t-shirt with a distressed green circle logo reading Just say no"},{"id":"support-your-local-murder-tee","name":"Support Your Local Murder tee","caption":"A murder of crows, sticking together. For bird people and true crime fans.","kind":"Unisex tee","price":"$30.00","url":"https://www.etsy.com/listing/4593307642/support-your-local-murder-tee-raven-crow","image":"assets/shop/support-your-local-murder-tee.webp","alt":"White t-shirt printed with four black crows and the words Support Your Local Murder"},{"id":"rosie-riveter-pin","name":"Rosie the Riveter pin","caption":"We can do it, on your denim jacket. A glossy pin of the classic Rosie art.","kind":"Pin button","price":"From $6.10","url":"https://www.etsy.com/listing/4593859985/rosie-the-riveter-artwork-pin-button","image":"assets/shop/rosie-riveter-pin.webp","alt":"Round yellow pin button showing Rosie the Riveter flexing her arm"},{"id":"franklin-blanket","name":"Ben Franklin money blanket","caption":"Ben Franklin's engraved stare, blown up on a plush velveteen throw. Very money.","kind":"Velveteen throw","price":"From $25.00","url":"https://www.etsy.com/listing/4433255473/benjamin-franklin-portrait-blanket-money","image":"assets/shop/franklin-blanket.webp","alt":"Blanket printed with a close-up of Benjamin Franklin's engraved face from the 100 dollar bill"},{"id":"tiny-person-keychain","name":"Tiny person keychain","caption":"A tiny man in a green jacket, sealed in a clear capsule. For absolutely no reason.","kind":"Keychain","price":"$14.95","url":"https://www.etsy.com/listing/4598077309/tiny-person-in-a-capsule-keychain","image":"assets/shop/tiny-person-keychain.webp","alt":"Keychain with a tiny man in a green jacket and blue pants inside a clear pill-shaped capsule"}];
