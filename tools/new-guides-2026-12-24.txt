@@ -1,0 +1,216 @@
+# Format: "== slug" starts a guide, "key: value" lines describe it, "id | Good for sentence" lines are the picks in order.
+== treat-yourself-gifts
+h1: Treat Yourself Gifts for Spending Your Gift Cards
+rx: Rx: For you. Yes, you.
+desc: Treat yourself gifts for all those holiday gift cards: a banana bean bag, a disco ball that melted, a goose for your desk and more fun finds for you.
+intro: You bought for everyone else. Your turn. These are the finds nobody thinks to put on a list: a bean bag shaped like bananas, a lamp that lays an egg, a desk goose with opinions. Got a gift card burning a hole in your pocket? This is what it was for.
+mascot: cheer
+tile: t-yellow | Treat yourself | Your gift cards have been waiting for this.
+anchor: treat yourself gifts
+related: january-mood-boosters, dopamine-decor, gifts-under-25
+board: Gift Ideas
+season: Dec 24 to Feb 28, extra weight Dec 26 to Jan 31
+banana-bean-bag | The person who asked for nothing and secretly wanted a chair made of bananas.
+duck-egg-lamp | Anyone whose nightstand needs a small, glowing event.
+melted-disco-ball | The one who hosted all the parties and now needs to lie down.
+desktop-goose | Going back to work with a bodyguard.
+black-cat-heating-pad | Cold couches, long movies and people whose landlord said no pets.
+dopamine-molecule-neon-sign | Lighting up the corner where good moods happen.
+lego-starry-night | A whole quiet weekend with your phone in another room.
+shark-blanket-hoodie | Wearing to the fridge and back. That counts as an outfit.
+strawberry-bookends | The stack of books you swear you're reading this year.
+capybara-mama-plush | Hugging one capybara and discovering four more.
+buddha-board | People who like making art but not keeping it.
+f-bomb-bath-bombs | The first bath in weeks that nobody interrupts.
+mini-working-record-player | Your desk, which has been missing a very tiny soundtrack.
+rainbow-disco-earrings | Wearing on a regular Tuesday for no reason at all.
+== january-mood-boosters
+h1: Cozy, Colorful Finds for the January Blahs
+rx: Rx: For when the tree comes down
+desc: Beat the January blahs with cozy, colorful finds: a rainbow maker for your window, a tomato lamp, a salted butter blanket and more little mood lifts.
+intro: The lights are down, it's dark by dinner and the snacks have turned responsible. Time to put some color back. Everything here glows, sparkles or wraps around you like a burrito, so your home still feels fun after the decorations go in the closet.
+mascot: wave
+tile: t-blue | Beat the January blahs | Glowy, cozy and brighter than the weather.
+anchor: finds for the January blahs
+related: treat-yourself-gifts, home-decor, funny-throw-pillows
+board: Dopamine Home
+season: Dec 26 to Jan 31
+solar-powered-rainbowmaker | Making the most of the one sunny hour you get.
+tomato-lamp | Pretending it's August, one nightstand at a time.
+salted-butter-blanket | Anyone whose winter plan is to melt into the couch.
+disco-ball-sun-catcher | A window with nothing going on outside it.
+what-if-it-all-works-out-neon | Starting the year with a hopeful question instead of a resolution.
+purple-lava-lamp | Staring at something slow that isn't a screen.
+lego-happy-plants | People whose real plants did not survive December.
+pearl-shell-lamp | Mermaids stuck inland until spring.
+burrito-blanket | Going from human to burrito in under ten seconds.
+giant-paper-poppies | Flowers that don't care how cold it is.
+disco-string-lights | Replacing the tree lights so the room doesn't feel so empty.
+moss-pond-rug | Bare feet that miss the outdoors.
+campfire-reading-pillow | Camping indoors, where the heat works.
+dopamine-cat-shower-curtain | Waking up to something louder than your alarm.
+== valentines-gifts-for-him
+h1: Funny Valentine's Gifts for Him
+rx: Rx: For the guy who says he's easy to shop for
+desc: Funny Valentine's gifts for him: a sword for cheese, a tiny game console, skeleton heart hands and more weird little ways to say I like you.
+intro: He'll tell you he doesn't need anything for Valentine's Day, and he's technically right. Nobody needs a sword that grates cheese. But he'll use it every pasta night and tell everyone who gave it to him, and that's romance.
+mascot: thumbs-up
+tile: t-blue | Valentine's for him | Romance, but there's a sword.
+anchor: funny Valentine's gifts for him
+related: gifts-for-him, valentines-gifts-under-25, valentines-gifts-for-her
+board: Gift Ideas
+season: Dec 26 to Feb 14, extra weight Jan 10 to Feb 14
+skeleton-heart-hands | Telling him you'll love him until you're both bones.
+sword-cheese-grater | The knight in charge of parmesan.
+anatomical-heart-plush | Giving him your heart, valves and all.
+thumby-keychain-game-console | The guy who has a favorite console from every decade.
+couch-club-tin-sign | Couples whose perfect date night is staying put.
+bear-hands-oven-mitts | The man who gives great bear hugs and okay lasagna.
+spinning-food-decision-dice | Ending the "I don't know, what do you want?" talk forever.
+pizza-boss-cutter | Heart-shaped pizza night, handled with power tool energy.
+vinyl-record-coasters | The one who made you a playlist and meant it.
+emotion-face-socks | Letting his feet say what he's feeling.
+chubby-cat-couple-art | Two round cats at sunset. It's you two. You know it is.
+purple-lava-lamp | Mood lighting with an actual mood.
+== valentines-gifts-for-her
+h1: Funny, Cute Valentine's Gifts for Her
+rx: Rx: For her, instead of another teddy bear
+desc: Funny, cute Valentine's gifts for her: paper poppies that never wilt, a pearl shell lamp, a queen of hearts print and other gifts she'll remember.
+intro: Roses are lovely and gone in a week. These stick around: poppies made of paper, a pearl that glows in its shell, a queen of hearts for her wall. All of them say you were paying attention, which is the whole trick.
+mascot: peace
+tile: t-pink | Valentine's for her | Sweeter than a gas station rose.
+anchor: cute Valentine's gifts for her
+related: gifts-for-her, galentines-day-gifts, valentines-gifts-for-him
+board: Gift Ideas
+season: Dec 26 to Feb 14, extra weight Jan 10 to Feb 14
+queen-of-hearts-print | Reminding her who runs this apartment.
+giant-paper-poppies | The bouquet that will still be here in July.
+pearl-shell-lamp | A little treasure for her side of the bed.
+friendship-lamp | Long distance. Tap yours, hers lights up, no words needed.
+dopamine-molecule-necklace | Saying "you make me happy" in chemistry.
+you-look-good-bath-mat | Giving her a compliment on the days you leave early.
+strawberry-bookends | The girl whose to-read pile is a load-bearing wall.
+capybara-mama-plush | Someone who has said "I need a hug" this week.
+f-bomb-bath-bombs | A long soak and a strong opinion.
+monet-water-lilies-cat-art | The museum date that ended in the gift shop.
+snail-spa-headbands | Spa night at home. Get two and join her.
+fuggler-bouquet | Handing her a bouquet and watching her face do several things.
+== galentines-day-gifts
+h1: Funny Galentine's Day Gifts for Your Favorite People
+rx: Rx: For the whole group chat
+desc: Funny Galentine's Day gifts for your best friends: a crochet candle with a threat, a mystic pickle, a Golden Girls candle and more group chat favorites.
+intro: Galentine's Day is February 13, and it might be the better holiday. These are for the friends who answer on the first ring: small enough to buy for the whole group, weird enough to get a voice note back.
+mascot: crew
+tile: t-lavender | Galentine's Day | For the friends who know too much.
+anchor: Galentine's Day gifts
+related: gifts-for-best-friend, valentines-gifts-for-her, gifts-under-15
+board: Gift Ideas
+season: Dec 26 to Feb 13, extra weight Jan 10 to Feb 13
+crochet-friendship-candle | The friend who is legally not allowed to replace you.
+golden-girls-prayer-candle | Your future roommates in Miami.
+national-treasure-mug | The one you'd steal the Declaration of Independence for.
+mystic-pickle | Asking about her ex so you don't have to answer.
+snail-spa-headbands | Matching face masks and a terrible movie.
+rainbow-disco-earrings | The friend who starts the dancing.
+saltini-tumbler | Margaritas that make it from the kitchen to the couch.
+butter-socks | The smooth one in the group.
+capybara-blind-box | Opening together and arguing over who got the best one.
+scented-lava-gel-pens | Writing each other notes like it's seventh grade.
+never-lose-your-whimsy-art | The friend who still stops to look at every dog.
+break-glass-emergency-box | Filling with chocolate and one very specific inside joke.
+== valentines-gifts-under-25
+h1: Funny Valentine's Gifts Under $25
+rx: Rx: For big feelings and a small budget
+desc: Funny Valentine's gifts under $25: a surfing seal, an emotional support Cheez-It, lava lamp gel pens and more small gifts with big heart.
+intro: New crush? Small budget? Agreed to "not do gifts this year"? This is the list. Everything here was $25 or less last time I checked, so it says "I like you" without making things weird. Well, the bad kind of weird.
+mascot: point
+tile: t-orange | Valentine's under $25 | Big feelings. Small receipt.
+anchor: Valentine's gifts under $25
+related: valentines-gifts-for-her, valentines-gifts-for-him, gifts-under-15
+board: Gift Ideas
+season: Dec 26 to Feb 14, extra weight Jan 10 to Feb 14
+skeleton-heart-hands | Spooky people in love.
+emotional-support-cheez-it | The partner who is also your snack.
+surfing-seal-squishy | A tiny "saw this and thought of you."
+little-grater-gift-set | Telling them life is grater with them around.
+wine-wiener | Date night at home with a very classy bottle.
+relaxolotl | The one who makes you tea without asking.
+pedro-pascal-candle | Being honest about your competition.
+national-treasure-mug | A compliment they get to drink out of.
+screaming-goat-desk-toy | Expressing your love at full volume.
+wonderball | Deciding if you should say it first.
+brainwashed-soap | Someone who is always on your mind.
+chill-out-floaty-pen | A love note that needs the right pen.
+== funny-birthday-gifts
+h1: Funny Birthday Gifts They Won't See Coming
+rx: Rx: For another lap around the sun
+desc: Funny birthday gifts they won't see coming: forest candles for the cake, a melting clock, a talking crystal ball and more weird ideas for any age.
+intro: A birthday gift has one job: make the person laugh before they've got the paper all the way off. These do it. There are candles that turn a cake into a forest, a clock that has given up on time, and a horse shark. No further questions on the horse shark.
+mascot: cheer
+tile: t-orange | Birthday gifts | One year older. Zero years more serious.
+anchor: funny birthday gifts
+related: gifts-for-best-friend, gifts-under-25, gifts-for-person-who-has-everything
+board: Gift Ideas
+season: all year
+woodland-wicks | Turning a grocery store cake into a tiny forest.
+melting-clock | The friend who has feelings about turning 30, 40 or 70.
+hork-plush | The person who deserves a horse and a shark.
+mr-predicto-crystal-ball | Finding out what the next year has in store.
+initial-bomb-paperweight | Someone whose personality enters the room first.
+chicken-vs-hotdog-game | Birthday parties that need a sport nobody trains for.
+pink-balloon-dog | The balloon that will still be up next week.
+break-glass-emergency-box | Making birthday cash a lot more dramatic.
+vinyl-record-coasters | The one who says music peaked in their year.
+mini-vhs-tapes-capsule | Anyone old enough to have been kind and rewound.
+giant-goose-pillow | Handing over unwrapped, because how would you wrap it?
+dinosaur-taco-holders | Birthday tacos, served prehistorically.
+fancy-dog-paint-by-numbers | A birthday hobby they didn't know they wanted.
+gummy-bear-mugshot-art | The usual suspects at every party.
+== funny-housewarming-gifts
+h1: Funny Housewarming Gifts for a New Place
+rx: Rx: For four empty walls
+desc: Funny housewarming gifts for a new place: a butter rug, a hot dog vase, sheep for the toilet paper and more weird decor to make it feel like home.
+intro: They already have a candle. They've been given nine candles. Bring the thing guests ask about instead: a rug that looks like butter, a vase that looks like a hot dog, or a small flock of sheep to look after the toilet paper.
+mascot: wave
+tile: t-mint | Housewarming gifts | Better than a tenth candle.
+anchor: funny housewarming gifts
+related: home-decor, dopamine-decor, weird-kitchen-gadgets
+board: Dopamine Home
+season: all year, extra weight Apr to Aug
+butter-rug | The hallway that needs a little richness.
+hot-dog-vase | Their first bouquet in the new kitchen.
+sheep-toilet-paper-holder | Making the smallest room the best one.
+crochet-flower-pot-coasters | Protecting the first table that didn't come from a curb.
+trex-eating-gnome-statue | Meeting the neighbors, one confused look at a time.
+giant-push-pin-hooks | Coats, keys and bags that currently live on a chair.
+raw-chicken-vase | Friends who will put flowers in absolutely anything.
+chef-was-cute-poster | The first bad review this kitchen will never get.
+egg-bath-mats | Waking up slowly in a new place.
+golden-girls-dishwasher-magnet | New roommates and the oldest argument in the house.
+modern-cuckoo-clock | A home that's too quiet without the old noises.
+snackaroni | The pantry, the one room they unpacked first.
+face-planters | Plants that made the move and deserve a nice seat.
+storm-cloud-weather-predictor | Finding out what the weather does around here.
+== gifts-for-a-bad-week
+h1: Funny Gifts for a Friend Having a Bad Week
+rx: Rx: For when "that stinks" isn't enough
+desc: Funny gifts for a friend having a bad week: a duck lamp that's done too, a dumpster for their desk, a comfy capybara and more little pick-me-ups.
+intro: You can't fix their week, but you can mail them a duck that's lying face down too. These are small, silly ways to say "I'm on your side." No big speech needed. Add a note, skip the advice, and maybe send snacks.
+mascot: shy
+tile: t-lavender | For a bad week | A hug, but it's a duck lamp.
+anchor: gifts for a friend having a bad week
+related: gifts-for-best-friend, funny-throw-pillows, gifts-under-15
+board: Gift Ideas
+season: all year, extra weight Jan and Feb
+lying-flat-duck-lamp | The friend who is also face down right now.
+emotional-support-cheez-it | Being there for them when you can't be there.
+dumpster-desk-organizer | A job that is currently on fire.
+burrito-blanket | Hiding from everyone except the delivery person.
+screaming-goat-desk-toy | Letting something else do the screaming.
+chill-pill-pillow | A nap with a sense of humor.
+capybara-mama-plush | Borrowing a little calm from an expert.
+what-if-it-all-works-out-neon | The friend who could use a good question.
+im-fine-kitchen-towels | The one who says "I'm fine" in that voice.
+burn-something-candle | Lighting on Friday, after the last email.
+have-you-tried-cheese-towel | Advice that has never once been wrong.
+grumpy-toad-statue | Someone who doesn't want to be cheered up yet. Fair.

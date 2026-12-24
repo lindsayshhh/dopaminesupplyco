@@ -43,6 +43,15 @@ ANCHOR = {
     'gifts-for-him': 'funny gifts for him',
     'gifts-for-her': 'funny gifts for her',
     'gifts-for-person-who-has-everything': 'gifts for the person who has everything',
+    'treat-yourself-gifts': 'treat yourself gifts',
+    'january-mood-boosters': 'finds for the January blahs',
+    'valentines-gifts-for-him': "funny Valentine's gifts for him",
+    'valentines-gifts-for-her': "cute Valentine's gifts for her",
+    'galentines-day-gifts': "Galentine's Day gifts",
+    'valentines-gifts-under-25': "Valentine's gifts under $25",
+    'funny-birthday-gifts': 'funny birthday gifts',
+    'funny-housewarming-gifts': 'funny housewarming gifts',
+    'gifts-for-a-bad-week': 'gifts for a friend having a bad week',
 }
 # Three related guides for each guide. Add a row here when you add a guide.
 RELATED = {
@@ -64,6 +73,15 @@ RELATED = {
     'gifts-for-him': ['gifts-for-her', 'desk-gifts-for-coworkers', 'weird-kitchen-gadgets'],
     'gifts-for-her': ['gifts-for-best-friend', 'dopamine-decor', 'gifts-under-50'],
     'gifts-for-person-who-has-everything': ['gifts-for-best-friend', 'dopamine-decor', 'gifts-under-50'],
+    'treat-yourself-gifts': ['january-mood-boosters', 'dopamine-decor', 'gifts-under-25'],
+    'january-mood-boosters': ['treat-yourself-gifts', 'home-decor', 'funny-throw-pillows'],
+    'valentines-gifts-for-him': ['gifts-for-him', 'valentines-gifts-under-25', 'valentines-gifts-for-her'],
+    'valentines-gifts-for-her': ['gifts-for-her', 'galentines-day-gifts', 'valentines-gifts-for-him'],
+    'galentines-day-gifts': ['gifts-for-best-friend', 'valentines-gifts-for-her', 'gifts-under-15'],
+    'valentines-gifts-under-25': ['valentines-gifts-for-her', 'valentines-gifts-for-him', 'gifts-under-15'],
+    'funny-birthday-gifts': ['gifts-for-best-friend', 'gifts-under-25', 'gifts-for-person-who-has-everything'],
+    'funny-housewarming-gifts': ['home-decor', 'dopamine-decor', 'weird-kitchen-gadgets'],
+    'gifts-for-a-bad-week': ['gifts-for-best-friend', 'funny-throw-pillows', 'gifts-under-15'],
 }
 
 # Gift guide tiles. The tile blocks on the homepage, the quiz page and every guide's "More gift guides"
@@ -81,22 +99,47 @@ TILES = {
     'desk-gifts-for-coworkers': ('t-lavender', 'Coworker gifts', 'For the eight hours you spend there.'),
     'gifts-for-tea-lovers': ('t-blue', 'Gifts for tea lovers', 'Tiny friends who live in your mug.'),
     'gifts-under-15': ('t-yellow', 'Under $15', 'Big laugh. Tiny receipt.'),
-    'gifts-under-25': ('t-green', 'Under $25', 'The Secret Santa sweet spot.'),
+    'gifts-under-25': ('t-green', 'Under $25', 'The gift swap sweet spot.'),
     'gifts-under-50': ('t-mint', 'Under $50', "For when they're worth a little more."),
     'weird-kitchen-gadgets': ('t-green', 'Weird kitchen gadgets', 'Funny tools that still do the job.'),
     'dopamine-decor': ('t-amber', 'Dopamine decor', 'Bright, loud and a little ridiculous.'),
     'funny-throw-pillows': ('t-mint', 'Funny pillows', 'Soft, squishy and a little absurd.'),
+    'treat-yourself-gifts': ('t-yellow', 'Treat yourself', 'Your gift cards have been waiting for this.'),
+    'january-mood-boosters': ('t-blue', 'Beat the January blahs', 'Glowy, cozy and brighter than the weather.'),
+    'valentines-gifts-for-him': ('t-blue', "Valentine's for him", "Romance, but there's a sword."),
+    'valentines-gifts-for-her': ('t-pink', "Valentine's for her", 'Sweeter than a gas station rose.'),
+    'galentines-day-gifts': ('t-lavender', "Galentine's Day", 'For the friends who know too much.'),
+    'valentines-gifts-under-25': ('t-orange', "Valentine's under $25", 'Big feelings. Small receipt.'),
+    'funny-birthday-gifts': ('t-orange', 'Birthday gifts', 'One year older. Zero years more serious.'),
+    'funny-housewarming-gifts': ('t-mint', 'Housewarming gifts', 'Better than a tenth candle.'),
+    'gifts-for-a-bad-week': ('t-lavender', 'For a bad week', "A hug, but it's a duck lamp."),
 }
+SEASON_GROUP = 'In season'
 TILE_GROUPS = [
-    ('For the holidays', ['spooky-cute-halloween-gifts', 'advent-calendars', 'weird-stocking-stuffers', 'funny-white-elephant-gifts']),
+    (SEASON_GROUP, ['treat-yourself-gifts', 'january-mood-boosters', 'valentines-gifts-for-him', 'valentines-gifts-for-her',
+                    'galentines-day-gifts', 'valentines-gifts-under-25',
+                    'spooky-cute-halloween-gifts', 'advent-calendars', 'weird-stocking-stuffers', 'funny-white-elephant-gifts']),
+    ('By occasion', ['funny-birthday-gifts', 'funny-housewarming-gifts', 'gifts-for-a-bad-week']),
     ('By person', ['gifts-for-her', 'gifts-for-best-friend', 'gifts-for-mom', 'gifts-for-him', 'gifts-for-person-who-has-everything',
                    'desk-gifts-for-coworkers', 'gifts-for-tea-lovers']),
     ('By budget', ['gifts-under-15', 'gifts-under-25', 'gifts-under-50']),
     ('By vibe', ['weird-kitchen-gadgets', 'dopamine-decor', 'funny-throw-pillows']),
 ]
-# Seasonal guides only get a tile in these months (the pages themselves stay live and in the sitemap).
-TILE_MONTHS = {'spooky-cute-halloween-gifts': {9, 10}}
-HOME_GUIDES_NOTE = 'Shop by holiday, person, budget or vibe.'
+# Seasonal guides only get a tile between these dates, first and last day included as 'MM-DD'. A window can run past
+# New Year. The pages themselves stay live and in the sitemap. Tiles change the next time this script runs.
+TILE_WINDOWS = {
+    'spooky-cute-halloween-gifts': ('09-01', '10-31'),
+    'advent-calendars': ('10-20', '12-05'),
+    'weird-stocking-stuffers': ('10-15', '12-23'),
+    'funny-white-elephant-gifts': ('11-01', '12-23'),
+    'treat-yourself-gifts': ('12-24', '02-28'),
+    'january-mood-boosters': ('12-24', '01-31'),
+    'valentines-gifts-for-him': ('12-24', '02-14'),
+    'valentines-gifts-for-her': ('12-24', '02-14'),
+    'galentines-day-gifts': ('12-24', '02-13'),
+    'valentines-gifts-under-25': ('12-24', '02-14'),
+}
+HOME_GUIDES_NOTE = 'Shop by season, occasion, person, budget or vibe.'
 HOME_GRID_LIMIT = 24  # cards in the homepage's static grid; app.js shows the rest with "Show more"
 
 QUICK_NAV = ('<nav class="quick-nav" aria-label="Quick links"><a href="index.html#guides">Gift guides</a>'
@@ -180,15 +223,22 @@ def pick_count(slug):
     return int(m.group(1)) if m else 0
 
 
+def in_season(slug, today=None):
+    if slug not in TILE_WINDOWS:
+        return True
+    a, b = TILE_WINDOWS[slug]
+    d = (today or datetime.date.today()).strftime('%m-%d')
+    return a <= d <= b if a <= b else d >= a or d <= b
+
+
 def tile_groups_html(exclude=None, countdown=False):
-    month = datetime.date.today().month
     out = []
     for title, slugs in TILE_GROUPS:
         tiles = []
         for slug in slugs:
             if slug == exclude or not (ROOT / f'{slug}.html').exists():
                 continue
-            if slug in TILE_MONTHS and month not in TILE_MONTHS[slug]:
+            if not in_season(slug):
                 continue
             color, name, blurb = TILES[slug]
             tiles.append(f'<a class="guide-tile {color}" href="{slug}.html"><span class="guide-rx"><span class="mini-capsule" '
@@ -196,7 +246,7 @@ def tile_groups_html(exclude=None, countdown=False):
                          f'<span class="go">Open the guide <span aria-hidden="true">→</span></span></a>')
         if not tiles:
             continue
-        extra = ' <span class="countdown" data-countdown hidden></span>' if countdown and title == 'For the holidays' else ''
+        extra = ' <span class="countdown" data-countdown hidden></span>' if countdown and title == SEASON_GROUP else ''
         out.append(f'<div class="guide-group"><h3 class="guide-group-title">{title}{extra}</h3>'
                    f'<div class="guide-tiles">{"".join(tiles)}</div></div>')
     return ''.join(out)
@@ -338,7 +388,9 @@ def do_quiz():
 def do_404():
     p = ROOT / '404.html'
     if p.exists():
-        p.write_text(set_quick_nav(p.read_text()))
+        # Root-relative links, because the 404 page can load at any address
+        s = set_tiles(set_quick_nav(p.read_text()))
+        p.write_text(re.sub(r'href="([a-z0-9-]+\.html)', r'href="/\1', s))
 
 
 def lastmod(path):

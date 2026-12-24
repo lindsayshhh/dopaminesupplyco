@@ -47,3 +47,6 @@ footer{border-top:1px solid var(--line);padding-top:22px;padding-bottom:22px}.fo
 .more-line .solid:hover{background:var(--orange)}
 .guide-group-title .countdown{display:inline-block;margin-left:10px;padding:3px 10px;border-radius:99px;background:var(--ink);color:var(--paper);letter-spacing:1px;vertical-align:1px}
 .guide-group-title .countdown[hidden]{display:none}
+
+.signup{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:44px;margin-bottom:44px;padding:26px 28px;border:2px solid var(--ink);border-radius:26px;box-shadow:4px 5px 0 var(--ink);background:#d8e897}
+.signup h2{font-size:28px}.signup p{margin-top:6px;font-size:14px}
