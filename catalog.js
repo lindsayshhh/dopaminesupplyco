@@ -4861,493 +4861,623 @@ window.PRODUCTS = [
  },
  {
   "id": "friendship-capsules-bottle",
-  "name": "friendship capsules bottle",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Friendship capsules in a bottle",
+  "caption": "Sixty tiny capsules, each with a rolled-up message for your best friend inside. A daily dose of being told you're great.",
+  "brand": "Hugs & Joy",
+  "moods": [
+   "Colorful",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0D9WHTYNJ",
   "sourceType": "amazon",
   "image": "assets/friendship-capsules-bottle.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41mPxkwlYHL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0D9WHTYNJ",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "f-it-ring",
-  "name": "f it ring",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "F*ck it ring",
+  "caption": "A stainless steel band that comes with a very short life philosophy on its card. Wear it to meetings.",
+  "brand": "GlameVibe",
+  "moods": [
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0HFHJXQT4",
   "sourceType": "amazon",
   "image": "assets/f-it-ring.webp",
   "imageSource": "https://m.media-amazon.com/images/I/31bCnkJM0RL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0HFHJXQT4",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "middle-finger-earrings",
-  "name": "middle finger earrings",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Middle-finger earrings",
+  "caption": "Tiny stud earrings shaped like a hand flipping the bird. One silver pair and one black pair, so you can say it twice.",
+  "brand": "Jovivi",
+  "moods": [
+   "Unnecessary",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0126YLFVA",
   "sourceType": "amazon",
   "image": "assets/middle-finger-earrings.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41XR8S1d4dL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0126YLFVA",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "toy-brick-earrings",
-  "name": "toy brick earrings",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Toy brick earrings",
+  "caption": "Rainbow dangles made of little stacked toy bricks. The only bricks that won't hurt your feet.",
+  "brand": "INLOLLY",
+  "moods": [
+   "Colorful",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0D47FDMSF",
   "sourceType": "amazon",
   "image": "assets/toy-brick-earrings.webp",
   "imageSource": "https://m.media-amazon.com/images/I/416uG+sn8eL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0D47FDMSF",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "instant-noodle-earrings",
-  "name": "instant noodle earrings",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Instant noodle earrings",
+  "caption": "One ear gets the noodle packet. The other gets the brick of noodles. Lunch you can wear.",
+  "brand": "Jowxsx",
+  "moods": [
+   "Weird",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0BLCG4DLS",
   "sourceType": "amazon",
   "image": "assets/instant-noodle-earrings.webp",
   "imageSource": "https://m.media-amazon.com/images/I/4161wksL-jL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0BLCG4DLS",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "pickle-martini-earrings",
-  "name": "pickle martini earrings",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Pickle earrings set",
+  "caption": "Six pairs of pickle earrings: slices, spears, whole dills and tiny labeled jars. Kind of a big dill.",
+  "brand": "Nosiny",
+  "moods": [
+   "Weird",
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DD6HHB8S",
   "sourceType": "amazon",
   "image": "assets/pickle-martini-earrings.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51K1pt0+GML._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DD6HHB8S",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "be-kind-of-a-bitch-bracelet",
-  "name": "be kind of a bitch bracelet",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Be Kind (of a b*tch) bracelet",
+  "caption": "A slim cuff that says Be Kind on the outside and finishes the sentence on the inside. Balance is important.",
+  "brand": "Lymhy",
+  "moods": [
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0CQKC9LLK",
   "sourceType": "amazon",
   "image": "assets/be-kind-of-a-bitch-bracelet.webp",
   "imageSource": "https://m.media-amazon.com/images/I/31jQ0Ixo0zL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0CQKC9LLK",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "fried-chicken-necklace",
-  "name": "fried chicken necklace",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Fried chicken necklace",
+  "caption": "One crispy little drumstick on a chain. Extra crispy jewelry.",
+  "brand": "HANMADE",
+  "moods": [
+   "Weird",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B092MH96W2",
   "sourceType": "amazon",
   "image": "assets/fried-chicken-necklace.webp",
   "imageSource": "https://m.media-amazon.com/images/I/31QiOVetLiL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B092MH96W2",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "banana-bag-charm",
-  "name": "banana bag charm",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Banana bag charm",
+  "caption": "A little banana, leaf and all, that dangles from your purse. Fruit, but make it fashion.",
+  "brand": "kate spade new york",
+  "moods": [
+   "Colorful",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GZWVW6BH",
   "sourceType": "amazon",
   "image": "assets/banana-bag-charm.webp",
   "imageSource": "https://m.media-amazon.com/images/I/31EPW6b9T5L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GZWVW6BH",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "chubby-raccoon-plush",
-  "name": "chubby raccoon plush",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Chubby raccoon plush",
+  "caption": "A very round trash panda with a very serious face. Cuddly, mildly feral.",
+  "brand": "Dinyinor",
+  "moods": [
+   "Cozy",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0C3GV2GVS",
   "sourceType": "amazon",
   "image": "assets/chubby-raccoon-plush.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41A0bVg5XPL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0C3GV2GVS",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "colorful-acrylic-chandelier",
-  "name": "colorful acrylic chandelier",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Red candy chandelier",
+  "caption": "A small red chandelier dripping with candy-colored drops, and it plugs right into the wall.",
+  "brand": "Alighting",
+  "moods": [
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0C274JSKJ",
   "sourceType": "amazon",
   "image": "assets/colorful-acrylic-chandelier.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41bIVht02-L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0C274JSKJ",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "raven-bookends",
-  "name": "raven bookends",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Raven bookends",
+  "caption": "Two black ravens that hold your books in place and look very literary about it.",
+  "brand": "Streamline Imagined",
+  "moods": [
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B006UKOUKU",
   "sourceType": "amazon",
   "image": "assets/raven-bookends.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51uwzGuyoNL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B006UKOUKU",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "book-stack-candle",
-  "name": "book stack candle",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Jane Austen book stack candle",
+  "caption": "A candle sitting on a stack of Jane Austen classics, scented with earl grey tea and honey. A whole reading nook in one candle.",
+  "brand": "Steel Mill & Co.",
+  "moods": [
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0FMYPQJL2",
   "sourceType": "amazon",
   "image": "assets/book-stack-candle.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41e0dc0JrjL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0FMYPQJL2",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "macaroni-candle",
-  "name": "macaroni candle",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Giant macaroni candle",
+  "caption": "One enormous elbow macaroni made of wax, packed in its own little pasta box. Smells like vanilla, looks like dinner.",
+  "brand": "CabyGift",
+  "moods": [
+   "Weird",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0F298P3DR",
   "sourceType": "amazon",
   "image": "assets/macaroni-candle.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41t69ApMLJL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0F298P3DR",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "sriracha-keychain",
-  "name": "sriracha keychain",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Sriracha keychain",
+  "caption": "A tiny refillable hot sauce bottle that clips to your keys. Comes empty, so bring your own heat.",
+  "brand": "Pocket Sriracha",
+  "moods": [
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0146FIE5W",
   "sourceType": "amazon",
   "image": "assets/sriracha-keychain.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41eByakAnqL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0146FIE5W",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "mini-museum-of-us-kit",
-  "name": "mini museum of us kit",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Mini museum of us kit",
+  "caption": "A tiny build-it-yourself gallery with gold frames for your own photos and little visitors admiring them. Your relationship, curated.",
+  "brand": "Henkgo",
+  "moods": [
+   "Unnecessary",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GX9MTXCL",
   "sourceType": "amazon",
   "image": "assets/mini-museum-of-us-kit.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51f7HB8A26L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GX9MTXCL",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "retro-ufo-canvas",
-  "name": "retro ufo canvas",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Retro UFO wall art",
+  "caption": "A framed print of a flying saucer cruising over a desert highway. Vintage road trip, with company.",
+  "brand": "QVXUCR",
+  "moods": [
+   "Weird",
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0H6FSYMDR",
   "sourceType": "amazon",
   "image": "assets/retro-ufo-canvas.webp",
   "imageSource": "https://m.media-amazon.com/images/I/410Y+ZeaASL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0H6FSYMDR",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "take-a-number-dispenser",
-  "name": "take a number dispenser",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Take a Number mini dispenser",
+  "caption": "A tiny ticket dispenser and now-serving sign for your desk, like the deli counter but much smaller.",
+  "brand": "Running Press",
+  "moods": [
+   "Unnecessary",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/0762473754",
   "sourceType": "amazon",
   "image": "assets/take-a-number-dispenser.webp",
   "imageSource": "https://m.media-amazon.com/images/I/411KB-iRu3L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/0762473754",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "rock-pebble-cushions",
-  "name": "rock pebble cushions",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "River rock pillow covers",
+  "caption": "Six pillow covers printed to look like big smooth river rocks. A riverbed for the sofa.",
+  "brand": "K Kackool",
+  "moods": [
+   "Weird",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B083LMCF11",
   "sourceType": "amazon",
   "image": "assets/rock-pebble-cushions.webp",
   "imageSource": "https://m.media-amazon.com/images/I/513gufp6vZS._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B083LMCF11",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "ghost-booty-planter",
-  "name": "ghost booty planter",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Ghost booty planter",
+  "caption": "A little white ghost with an air plant for hair and a very full backside. Spooky with a wink.",
+  "brand": "Fidesoni",
+  "moods": [
+   "Weird",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0H9T163WR",
   "sourceType": "amazon",
   "image": "assets/ghost-booty-planter.webp",
   "imageSource": "https://m.media-amazon.com/images/I/31TCRtb1FLL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0H9T163WR",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "sensitive-plant-kit",
-  "name": "sensitive plant kit",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Sensitive plant grow kit",
+  "caption": "Grow the plant that folds up its leaves when you touch it, in its own little tub. A houseplant with feelings.",
+  "brand": "Buzzy",
+  "moods": [
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B08X95ZK9D",
   "sourceType": "amazon",
   "image": "assets/sensitive-plant-kit.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41hB5ypMEJL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B08X95ZK9D",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "possum-needlepoint-kit",
-  "name": "possum needlepoint kit",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Possum embroidery kit",
+  "caption": "Three possum designs to stitch, including one that says Embrace Chaos. A cozy craft starring everyone's favorite trash cat.",
+  "brand": "Mindsoft",
+  "moods": [
+   "Cozy",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0FLPZ44PL",
   "sourceType": "amazon",
   "image": "assets/possum-needlepoint-kit.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51UrJ8zVeHL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0FLPZ44PL",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "multicolor-waves-rug",
-  "name": "multicolor waves rug",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Dripping waves rug",
+  "caption": "A fancy old-fashioned rug that melts into green and gold waves halfway down. Your floor is having a moment.",
+  "brand": "Mosso",
+  "moods": [
+   "Colorful",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0H9N5GLTL",
   "sourceType": "amazon",
   "image": "assets/multicolor-waves-rug.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41Vuy7vuVrL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0H9N5GLTL",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "summon-demons-neon-sign",
-  "name": "summon demons neon sign",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Please Don't Summon Demons neon sign",
+  "caption": "A pink neon sign that kindly asks guests not to summon demons in the bathroom. House rules are house rules.",
+  "brand": "qbanziou",
+  "moods": [
+   "Weird",
+   "Unnecessary"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0FP4ZBVWT",
   "sourceType": "amazon",
   "image": "assets/summon-demons-neon-sign.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51G17bKfuOL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0FP4ZBVWT",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "thank-you-bag-vase",
-  "name": "thank you bag vase",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Thank You bag vase",
+  "caption": "A white vase shaped like a takeout bag, complete with the big red Thank You. Fancy flowers, corner store vibes.",
+  "brand": "BuzzingCosmos",
+  "moods": [
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0F88SL8VT",
   "sourceType": "amazon",
   "image": "assets/thank-you-bag-vase.webp",
   "imageSource": "https://m.media-amazon.com/images/I/31x-NEH0jnL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0F88SL8VT",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "two-tone-glass-vases",
-  "name": "two tone glass vases",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Two-tone glass vases",
+  "caption": "Two glass vases, one blue and green, one pink and yellow. Flip them over when you want a different look.",
+  "brand": "Cloudnola",
+  "moods": [
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0DCTC93HH",
   "sourceType": "amazon",
   "image": "assets/two-tone-glass-vases.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41npg8RzVXL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0DCTC93HH",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "gluten-hates-me-bread-plush",
-  "name": "gluten hates me bread plush",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Gluten Hates Me bread plush",
+  "caption": "A teary little slice of bread that knows it isn't you, it's the gluten. Finally, bread you can hold.",
+  "brand": "Punchkins",
+  "moods": [
+   "Weird",
+   "Cozy"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0CHMY4M92",
   "sourceType": "amazon",
   "image": "assets/gluten-hates-me-bread-plush.webp",
   "imageSource": "https://m.media-amazon.com/images/I/4150sYZtJhL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0CHMY4M92",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "succulent-pillow",
-  "name": "succulent pillow",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Succulent pillow",
+  "caption": "A plush pillow shaped like a plump green succulent. The only plant you can't overwater.",
+  "brand": "Green Philosophy Co.",
+  "moods": [
+   "Cozy",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B07FP84F1M",
   "sourceType": "amazon",
   "image": "assets/succulent-pillow.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41+qtBX8loL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B07FP84F1M",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "emotional-support-nuggets",
-  "name": "emotional support nuggets",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Emotional support nuggets",
+  "caption": "A little red basket of plush chicken nuggets with happy faces. Comfort food, literally.",
+  "brand": "Relatable",
+  "moods": [
+   "Cozy",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0CFBBBSHY",
   "sourceType": "amazon",
   "image": "assets/emotional-support-nuggets.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41AX7emSM3L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0CFBBBSHY",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "masterpiece-picture-cube",
-  "name": "masterpiece picture cube",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Masterpiece magnetic puzzle",
+  "caption": "Eighty magnetic cubes that flip and snap into six famous paintings, Mona Lisa included. A tiny museum you can rearrange.",
+  "brand": "TOSY",
+  "moods": [
+   "Unnecessary",
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0GYFDP7YM",
   "sourceType": "amazon",
   "image": "assets/masterpiece-picture-cube.webp",
   "imageSource": "https://m.media-amazon.com/images/I/515BWPctA-L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0GYFDP7YM",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "smile-fish-bath-mat",
-  "name": "smile fish bath mat",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Rainbow fish bath mat",
+  "caption": "A big, loud, rainbow-finned fish for your bathroom floor. The catch of the day, every day.",
+  "brand": "awlnail",
+  "moods": [
+   "Weird",
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0CSKD9GHY",
   "sourceType": "amazon",
   "image": "assets/smile-fish-bath-mat.webp",
   "imageSource": "https://m.media-amazon.com/images/I/51r+xFyOFVL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0CSKD9GHY",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "jelly-pink-keyboard",
-  "name": "jelly pink keyboard",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Pink ombre keyboard",
+  "caption": "A wireless keyboard that fades from pale pink to hot pink. Typing that looks like candy.",
+  "brand": "seenda",
+  "moods": [
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0HGR7Y5HZ",
   "sourceType": "amazon",
   "image": "assets/jelly-pink-keyboard.webp",
   "imageSource": "https://m.media-amazon.com/images/I/41fsnEcG4pL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0HGR7Y5HZ",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "tomato-pillow",
-  "name": "tomato pillow",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Tomatoes on the vine plush",
+  "caption": "Four plush tomatoes hanging out on one green vine, each in a slightly different mood. A family portrait.",
+  "brand": "LANPU",
+  "moods": [
+   "Cozy",
+   "Colorful"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0G58C5YNH",
   "sourceType": "amazon",
   "image": "assets/tomato-pillow.webp",
   "imageSource": "https://m.media-amazon.com/images/I/313x8gfrOkL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0G58C5YNH",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "stacked-olives-vase",
-  "name": "stacked olives vase",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Stacked olives vase",
+  "caption": "A ceramic vase shaped like three green martini olives in a stack. Hold the gin, add the tulips.",
+  "brand": "ban.do",
+  "moods": [
+   "Colorful",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0FLKJG858",
   "sourceType": "amazon",
   "image": "assets/stacked-olives-vase.webp",
   "imageSource": "https://m.media-amazon.com/images/I/313vCbQA+1L._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0FLKJG858",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  },
  {
   "id": "velvet-cat-pillow",
-  "name": "velvet cat pillow",
-  "caption": "",
-  "brand": "",
-  "moods": [],
+  "name": "Black cat pillow",
+  "caption": "A black cat pillow with its tail up, like it just walked across your couch. All the attitude, none of the hair.",
+  "brand": "Creative Co-Op",
+  "moods": [
+   "Cozy",
+   "Weird"
+  ],
   "referencePrice": null,
   "source": "https://www.amazon.com/dp/B0HG93Q2VK",
   "sourceType": "amazon",
   "image": "assets/velvet-cat-pillow.webp",
   "imageSource": "https://m.media-amazon.com/images/I/21dHfGG8+AL._AC_SL1500_.jpg",
   "affiliateUrl": "https://www.amazon.com/dp/B0HG93Q2VK",
-  "active": false
+  "amazonVerified": null,
+  "active": true
  }
 ];
 window.SHOP_ITEMS = [{"id":"tiny-person-necklace","name":"Tiny person necklace","caption":"A hand-painted tiny human sealed in a clear pill capsule. Emotional support, worn daily.","kind":"Necklace","price":"$20.00","url":"https://www.etsy.com/listing/4606008946/hand-painted-miniature-person-necklace","image":"assets/shop/tiny-person-necklace.webp","alt":"Clear pill-shaped capsule pendant holding a tiny hand-painted woman in a purple top, on a silver chain"},{"id":"just-say-no-tee","name":"Just Say No tee","caption":"A retro green circle logo with a firm little message. Garment-dyed and lived-in soft.","kind":"Unisex tee","price":"$35.00","url":"https://www.etsy.com/listing/4593892518/just-say-no-circle-logo-t-shirt-retro","image":"assets/shop/just-say-no-tee.webp","alt":"White t-shirt with a distressed green circle logo reading Just say no"},{"id":"support-your-local-murder-tee","name":"Support Your Local Murder tee","caption":"A murder of crows, sticking together. For bird people and true crime fans.","kind":"Unisex tee","price":"$30.00","url":"https://www.etsy.com/listing/4593307642/support-your-local-murder-tee-raven-crow","image":"assets/shop/support-your-local-murder-tee.webp","alt":"White t-shirt printed with four black crows and the words Support Your Local Murder"},{"id":"rosie-riveter-pin","name":"Rosie the Riveter pin","caption":"We can do it, on your denim jacket. A glossy pin of the classic Rosie art.","kind":"Pin button","price":"From $6.10","url":"https://www.etsy.com/listing/4593859985/rosie-the-riveter-artwork-pin-button","image":"assets/shop/rosie-riveter-pin.webp","alt":"Round yellow pin button showing Rosie the Riveter flexing her arm"},{"id":"franklin-blanket","name":"Ben Franklin money blanket","caption":"Ben Franklin's engraved stare, blown up on a plush velveteen throw. Very money.","kind":"Velveteen throw","price":"From $25.00","url":"https://www.etsy.com/listing/4433255473/benjamin-franklin-portrait-blanket-money","image":"assets/shop/franklin-blanket.webp","alt":"Blanket printed with a close-up of Benjamin Franklin's engraved face from the 100 dollar bill"},{"id":"tiny-person-keychain","name":"Tiny person keychain","caption":"A tiny man in a green jacket, sealed in a clear capsule. For absolutely no reason.","kind":"Keychain","price":"$14.95","url":"https://www.etsy.com/listing/4598077309/tiny-person-in-a-capsule-keychain","image":"assets/shop/tiny-person-keychain.webp","alt":"Keychain with a tiny man in a green jacket and blue pants inside a clear pill-shaped capsule"}];
