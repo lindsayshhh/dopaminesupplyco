@@ -473,6 +473,7 @@ async function makeTicket(p, n) {
   for (const ln of lines.slice(0, 3)) { t(ln, y, size, '#ffd84d'); y += size + 14; }
   y += 10;
   t(n === 1 ? 'ON THE FIRST TRY!' : `IN ${n} TRIES`, y, 32, '#7be0d6');
+  t('JUST FOR FUN. NO ACTUAL PRIZE.', (LH - 48) * K, 24, '#b9b2d6');
   t('DOPAMINESUPPLYCO.COM/CLAW', (LH - 34) * K, 24, '#fff9ee');
   return new Promise(res => { try { F.toBlob(b => res(b), 'image/png'); } catch { res(null); } });
 }

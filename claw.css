@@ -8,6 +8,7 @@
 .claw-intro h1{color:#fff9ee;text-shadow:0 0 18px #ff4fa366}
 .claw-intro h1 span{color:var(--neon-pink)}
 .claw-sub{font-size:16px;line-height:1.6;color:#d9cfee}
+.claw-fun{font-size:14px;font-weight:700;line-height:1.5;color:#ffd84d;margin:0}
 
 /* Cabinet */
 .cab{width:100%;max-width:440px;background:linear-gradient(180deg,#4a1d8a,#2b0f57 60%,#1d0a3d);border:3px solid #0b0318;border-radius:22px 22px 14px 14px;padding:14px 14px 16px;box-shadow:0 0 0 3px var(--neon-pink),0 0 34px #ff4fa366,8px 10px 0 3px #0b0318;display:flex;flex-direction:column;gap:12px}
