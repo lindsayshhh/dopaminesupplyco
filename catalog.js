@@ -6364,6 +6364,24 @@ window.PRODUCTS = [
   "affiliateUrl": "https://www.amazon.com/dp/B088FLXZ9T",
   "amazonVerified": null,
   "active": true
+ },
+ {
+  "id": "nouglas-crochet-nug-plush",
+  "name": "Nouglas the crochet nug plush",
+  "caption": "A handmade crochet weed nug named Nouglas, and he comes in his own gift box. The chillest bud you'll ever hug.",
+  "brand": "Fuzz n Wags",
+  "moods": [
+   "Weird",
+   "Cozy"
+  ],
+  "referencePrice": null,
+  "source": "https://www.amazon.com/dp/B0FM7FT6SQ",
+  "sourceType": "amazon",
+  "image": "assets/nouglas-crochet-nug-plush.webp",
+  "imageSource": "https://m.media-amazon.com/images/I/61cU7xW7d5L._AC_SL1500_.jpg",
+  "affiliateUrl": "https://www.amazon.com/dp/B0FM7FT6SQ",
+  "amazonVerified": "2026-12-27",
+  "active": true
  }
 ];
 window.SHOP_ITEMS = [{"id":"tiny-person-necklace","name":"Tiny person necklace","caption":"A hand-painted tiny human sealed in a clear pill capsule. Emotional support, worn daily.","kind":"Necklace","price":"$20.00","url":"https://www.etsy.com/listing/4606008946/hand-painted-miniature-person-necklace","image":"assets/shop/tiny-person-necklace.webp","alt":"Clear pill-shaped capsule pendant holding a tiny hand-painted woman in a purple top, on a silver chain"},{"id":"just-say-no-tee","name":"Just Say No tee","caption":"A retro green circle logo with a firm little message. Garment-dyed and lived-in soft.","kind":"Unisex tee","price":"$35.00","url":"https://www.etsy.com/listing/4593892518/just-say-no-circle-logo-t-shirt-retro","image":"assets/shop/just-say-no-tee.webp","alt":"White t-shirt with a distressed green circle logo reading Just say no"},{"id":"support-your-local-murder-tee","name":"Support Your Local Murder tee","caption":"A murder of crows, sticking together. For bird people and true crime fans.","kind":"Unisex tee","price":"$30.00","url":"https://www.etsy.com/listing/4593307642/support-your-local-murder-tee-raven-crow","image":"assets/shop/support-your-local-murder-tee.webp","alt":"White t-shirt printed with four black crows and the words Support Your Local Murder"},{"id":"rosie-riveter-pin","name":"Rosie the Riveter pin","caption":"We can do it, on your denim jacket. A glossy pin of the classic Rosie art.","kind":"Pin button","price":"From $6.10","url":"https://www.etsy.com/listing/4593859985/rosie-the-riveter-artwork-pin-button","image":"assets/shop/rosie-riveter-pin.webp","alt":"Round yellow pin button showing Rosie the Riveter flexing her arm"},{"id":"franklin-blanket","name":"Ben Franklin money blanket","caption":"Ben Franklin's engraved stare, blown up on a plush velveteen throw. Very money.","kind":"Velveteen throw","price":"From $25.00","url":"https://www.etsy.com/listing/4433255473/benjamin-franklin-portrait-blanket-money","image":"assets/shop/franklin-blanket.webp","alt":"Blanket printed with a close-up of Benjamin Franklin's engraved face from the 100 dollar bill"},{"id":"tiny-person-keychain","name":"Tiny person keychain","caption":"A tiny man in a green jacket, sealed in a clear capsule. For absolutely no reason.","kind":"Keychain","price":"$14.95","url":"https://www.etsy.com/listing/4598077309/tiny-person-in-a-capsule-keychain","image":"assets/shop/tiny-person-keychain.webp","alt":"Keychain with a tiny man in a green jacket and blue pants inside a clear pill-shaped capsule"}];
